@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="U8XP-iFrfPhUbieOauhy">
-    <mxGraphModel dx="793" dy="447" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="835" dy="471" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -26,7 +26,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=20;" value="Asymmetric Cipher" vertex="1">
-          <mxGeometry height="60" width="120" x="520" y="160" as="geometry" />
+          <mxGeometry height="60" width="120" x="480" y="160" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-16" edge="1" parent="1" source="h1gxTR8qQEIbsE8og6mb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;strokeWidth=2;" target="h1gxTR8qQEIbsE8og6mb-8">
           <mxGeometry relative="1" as="geometry">
@@ -54,10 +54,10 @@
           <mxGeometry height="60" width="120" x="80" y="400" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=20;" value="RSA" vertex="1">
-          <mxGeometry height="60" width="120" x="600" y="240" as="geometry" />
+          <mxGeometry height="60" width="120" x="560" y="240" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=20;" value="Diffi-Hellman" vertex="1">
-          <mxGeometry height="60" width="120" x="600" y="320" as="geometry" />
+          <mxGeometry height="60" width="120" x="560" y="320" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-11" edge="1" parent="1" source="h1gxTR8qQEIbsE8og6mb-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.648;entryY=-0.05;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2;" target="h1gxTR8qQEIbsE8og6mb-2">
           <mxGeometry relative="1" as="geometry" />
@@ -79,7 +79,7 @@
           <mxGeometry height="60" width="120" x="360" y="460" as="geometry" />
         </mxCell>
         <mxCell id="h1gxTR8qQEIbsE8og6mb-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=20;" value="Elgammal" vertex="1">
-          <mxGeometry height="60" width="120" x="600" y="400" as="geometry" />
+          <mxGeometry height="60" width="120" x="560" y="400" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
